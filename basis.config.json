@@ -1,0 +1,24 @@
+{
+  "input": ["assets/**/*.{png,jpg,jpeg,tga,exr,hdr}"],
+  "outDir": "dist/textures",
+  "mipmaps": true,
+  "threads": 20,
+  "format": "ktx2",
+
+  "default": {
+    "mode": "uastc",
+    "zstd": 18,
+    "uastcLevel": 2,
+    "uastcRdo": true,
+    "uastcRdoQ": 1.5,
+    "srgb": true
+  },
+
+  "byType": {
+    "baseColor":   { "srgb": true,  "mode": "uastc", "uastcLevel": 4, "uastcRdo": true, "rdoLambda": 0.5, "rdoBlockScale": 128, "zstd": 22 },
+    "emissive":    { "srgb": true,  "mode": "uastc", "uastcLevel": 4, "uastcRdo": true, "rdoLambda": 0.5, "rdoBlockScale": 128, "zstd": 22 },
+    "occlusion":   { "srgb": false, "mode": "uastc", "uastcLevel": 4, "uastcRdo": true, "rdoLambda": 0.25, "rdoBlockScale": 150, "rdoDictionarySize": 65536, "zstd": 22 },
+    "metalrough":  { "srgb": false, "mode": "uastc", "uastcLevel": 4, "uastcRdo": true, "rdoLambda": 0.25, "rdoBlockScale": 150, "rdoDictionarySize": 65536, "zstd": 22 },
+    "normal":      { "srgb": false, "mode": "uastc", "uastcLevel": 4, "uastcRdo": true, "rdoLambda": 0.125, "rdoBlockScale": 150, "rdoDictionarySize": 65536, "zstd": 22 }
+  }
+}
